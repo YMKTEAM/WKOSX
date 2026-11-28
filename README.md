@@ -1,5 +1,7 @@
 ![](https://i.imgur.com/waxVImv.png)
-WebKeyOS - Sistema operativo de escritorio web para plataformas de baja potencia y Portables USB Key's
+## WebKeyOS - Sistema operativo de escritorio web para plataformas de baja potencia y Portables USB Key's
+
+Kernel v3.1.7 LTS (Build Stable) | Web UI v4.1.1 | LauncherOTA v2.1
 
 Subservicios - https://github.com/XDEVGMS/WKLabs
 
@@ -8,8 +10,6 @@ WebApp - https://github.com/YMKTEAM/WKOSX/tree/main/WebApp
 Background Login - https://github.com/XDEVGMS/WK0S/tree/main/WKBGround
 
 Idiomas+ - https://github.com/YMKTEAM/WKOSX/tree/main/LNG
-
-Kernel v3.1.7 LTS (Build Stable) | Web UI v4.1.1 | LauncherOTA v2.1
 
 Hecho con ❤️ por el equipo de XDEV Team, Nayeli, Kenai y ZKS.
 
