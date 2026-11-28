@@ -12,6 +12,11 @@ Idiomas+ - https://github.com/YMKTEAM/WKOSX/tree/main/LNG
 Kernel v3.1.7 LTS (Build Stable) | Web UI v4.1.1 | LauncherOTA v2.1
 
 Hecho con ❤️ por el equipo de XDEV Team, Nayeli, Kenai y ZKS.
+
+Install the latest version of Raspberry Pi OS / Orange Pi/ Armbian / Debian on an SD card / boot drive and boot it up. After setup and initialization is done, connect to it via SSH or use the Terminal App on your desktop to enter the following command
+
+wget -O install_wkos.sh https://raw.githubusercontent.com/YMKTEAM/WKOSX/refs/heads/main/setup/install_wkos.sh && bash install_wkos.sh
+
 ![](https://i.imgur.com/waxVImv.png)
 
 Features
