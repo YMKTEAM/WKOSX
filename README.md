@@ -15,7 +15,7 @@ Hecho con ❤️ por el equipo de XDEV Team, Nayeli, Kenai y ZKS.
 
 ![](https://i.imgur.com/waxVImv.png)
 
-Install from the Terminal
+Install WKOS from the Terminal
 
 Linux (armv6 / v7, arm64 and amd64)
 
@@ -25,6 +25,12 @@ Install the latest version of Raspberry Pi OS / Armbian / Debian on an SD card /
 
 ```bash
 wget -O install_wkos.sh https://raw.githubusercontent.com/YMKTEAM/WKOSX/refs/heads/main/setup/install_wkos.sh && bash install_wkos.sh
+```
+
+Uninstall WKOS from the terminal
+
+```bash
+wget -O uninstall_wkos.sh https://raw.githubusercontent.com/YMKTEAM/WKOSX/refs/heads/main/setup/uninstall_wkos.sh && bash uninstall_wkos.sh
 ```
 
 ![](https://i.imgur.com/waxVImv.png)
