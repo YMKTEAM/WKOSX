@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/waxVImv.png)
-## WebKeyOS - Sistema operativo de escritorio web para plataformas de baja potencia y Portables USB Key's
+# WebKeyOS - Sistema operativo de escritorio web para plataformas de baja potencia y Portables USB Key's
 
 Kernel v3.1.7 LTS (Build Stable) | Web UI v4.1.1 | LauncherOTA v2.1
 
