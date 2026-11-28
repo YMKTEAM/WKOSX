@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/waxVImv.png)
-# WebKeyOS - Sistema operativo de escritorio web para plataformas de baja potencia y Portables USB Key's
+WebKeyOS - Sistema operativo de escritorio web para plataformas de baja potencia y Portables USB Key's
 
 Kernel v3.1.7 LTS (Build Stable) | Web UI v4.1.1 | LauncherOTA v2.1
 
@@ -15,9 +15,9 @@ Hecho con ❤️ por el equipo de XDEV Team, Nayeli, Kenai y ZKS.
 
 ![](https://i.imgur.com/waxVImv.png)
 
-## Install Terminal
+Install Terminal
 
-### Linux (armv6 / v7, arm64 and amd64)
+Linux (armv6 / v7, arm64 and amd64)
 
 *(e.g. Raspberry Pi 4B, Raspberry Pi Zero W, Orange Pi, tiny VPS on lightsail or ramnode, only tested with Debian based Linux)*
 
