@@ -13,9 +13,19 @@ Kernel v3.1.7 LTS (Build Stable) | Web UI v4.1.1 | LauncherOTA v2.1
 
 Hecho con ❤️ por el equipo de XDEV Team, Nayeli, Kenai y ZKS.
 
-Install the latest version of Raspberry Pi OS / Orange Pi/ Armbian / Debian on an SD card / boot drive and boot it up. After setup and initialization is done, connect to it via SSH or use the Terminal App on your desktop to enter the following command
+![](https://i.imgur.com/waxVImv.png)
 
+## Install Terminal
+
+### Linux (armv6 / v7, arm64 and amd64)
+
+*(e.g. Raspberry Pi 4B, Raspberry Pi Zero W, Orange Pi, tiny VPS on lightsail or ramnode, only tested with Debian based Linux)*
+
+Install the latest version of Raspberry Pi OS / Armbian / Debian on an SD card / boot drive and boot it up. After setup and initialization is done, connect to it via SSH or use the Terminal App on your desktop to enter the following command
+
+```bash
 wget -O install_wkos.sh https://raw.githubusercontent.com/YMKTEAM/WKOSX/refs/heads/main/setup/install_wkos.sh && bash install_wkos.sh
+```
 
 ![](https://i.imgur.com/waxVImv.png)
 
