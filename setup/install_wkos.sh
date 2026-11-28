@@ -9,13 +9,13 @@ __        __   _     _  __           ___  ____
                               |___/             
 							  
 ----- WebKeyOS | TENSOR CORE Installer GXDEV -----	
------------------------------ v3.1.7 LTS ---------
+----------------------------- v3.X.X LTS ---------
 EOF
 
 echo ""
 
 # Prompt the user to agree to the GPLv3 SNK Navi license
-read -p "Install WebKeyOS v3.1.7 LTS, ¿do you want to continue? (y/n) " agree
+read -p "Install WebKeyOS v3.X.X LTS, ¿do you want to continue? (y/n) " agree
 
 if [[ $agree != "y" ]]; then
   echo "Starting preparations for WebKeyOS Core."
@@ -171,7 +171,7 @@ EOF
         ${sudo}systemctl daemon-reload
         ${sudo}systemctl enable webkeyos.service
 		${sudo}systemctl start webkeyos.service
-        echo "WebKeyOS Core v3.1.7 LTS installation completed!"
+        echo "WebKeyOS Core v3.X.X LTS installation completed!"
 		ip_address=$(hostname -I | awk '{print $1}')
 		echo "Please continue the system setup at http://$ip_address:$webkeyosport/"
     fi
