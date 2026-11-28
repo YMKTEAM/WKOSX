@@ -15,7 +15,7 @@ Hecho con ❤️ por el equipo de XDEV Team, Nayeli, Kenai y ZKS.
 
 ![](https://i.imgur.com/waxVImv.png)
 
-Install Terminal
+Install from the Terminal
 
 Linux (armv6 / v7, arm64 and amd64)
 
