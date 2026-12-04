@@ -37,10 +37,22 @@ mkdir webkeyos
 cd webkeyos || exit
 
 # Run apt-updates Linux
+clear
+echo "Check Update"
 ${sudo}apt-get update
+
+clear
+echo "Full Upgrade"
 ${sudo}apt-get full-upgrade -y
+
+clear
+echo "Install Net-Tools (Ffmpeg)"
 ${sudo}apt-get install ffmpeg net-tools -y
+
+clear
+echo "Install Samba"
 ${sudo}apt-get install samba -y
+clear
 
 # Determine the CPU architecture of the host
 if [[ $(uname -m) == "x86_64" ]]; then
