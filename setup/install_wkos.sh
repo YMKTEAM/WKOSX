@@ -38,19 +38,19 @@ cd webkeyos || exit
 
 # Run apt-updates Linux
 clear
-echo "Check Update"
+echo "Check linux Update"
 ${sudo}apt-get update
 
 clear
-echo "Full Upgrade"
+echo "Full linux Upgrade"
 ${sudo}apt-get full-upgrade -y
 
 clear
-echo "Install Net-Tools (Ffmpeg)"
+echo "Install or Update Net-Tools (Ffmpeg)"
 ${sudo}apt-get install ffmpeg net-tools -y
 
 clear
-echo "Install Samba"
+echo "Install or Update Tools (Samba)"
 ${sudo}apt-get install samba -y
 clear
 
