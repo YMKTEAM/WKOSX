@@ -13,8 +13,7 @@ __        __   _     _  __           ___  ____
 EOF
 
 # Ask user to confirm uninstall
-read -p "Are you sure you want to uninstall WebKeyOS?
-echo "This will delete all data in the WebKeyOS directory. (y/n) " choice
+read -p "Uninstall WebKeyOS? This will delete all data in the WKOS directory. (y/n) " choice
 
 if [ $USER = root ] ; then
   echo "You are root";
