@@ -5,11 +5,11 @@ Kernel v3.1.8 LTS (Stable) | Web UI v4.1.1 | LauncherOTA v2.1
 
 Subservicios - https://github.com/XDEVGMS/WKLabs
 
-WebApp - https://github.com/YMKTEAM/WKOSX/tree/main/WebApp
+WebApp - https://WebApp
 
 Background Login - https://github.com/XDEVGMS/WK0S/tree/main/WKBGround
 
-Idiomas+ - https://github.com/YMKTEAM/WKOSX/tree/main/LNG
+Idiomas+ - https://LNG
 
 Hecho con ❤️ por el equipo de XDEV Team, Nayeli, Kenai y ZKS.
 
